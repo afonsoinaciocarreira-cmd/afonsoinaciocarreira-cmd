@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:afonso.inscio.carreira@gmail.com">
+  <a href="mailto:afonso.inacio.carreira@gmail.com">
     <img src="https://img.shields.io/badge/Professional%20Contact-Email-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Professional Email" />
   </a>
   <img src="https://img.shields.io/badge/Development-Cross--Platform-18181B?style=for-the-badge&logo=linux&logoColor=white" alt="Cross-platform Development" />
@@ -105,7 +105,7 @@ Whether you need a completely new application, a custom system, an automation to
 
 <p align="center">
   <a href="mailto:afonso.inscio.carreira@gmail.com">
-    <strong>afonso.inscio.carreira@gmail.com</strong>
+    <strong>afonso.inacio.carreira@gmail.com</strong>
   </a>
 </p>
 
